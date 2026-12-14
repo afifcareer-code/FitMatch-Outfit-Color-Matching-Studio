@@ -1,6 +1,6 @@
 {
-  "name": "",
-  "description": "",
+  "name": "FitMatch",
+  "description": "Men's interactive outfit builder, color matching studio, and virtual try-on experience.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
